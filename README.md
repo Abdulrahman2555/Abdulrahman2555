@@ -9,8 +9,8 @@
 
 ## 💫 About Me
 
-🌸 Fourth-year **Computer Science** Student at Cairo University
-📊 **Data Scientist** with a strong background in **AI/ML** and hands-on **PyTorch**
-💻 **.NET Backend Developer** passionate about building scalable systems
-🤖 Integrating **Generative AI** into real-world applications
+🎓 Fourth-year **Computer Science** Student at Cairo University<br>
+📊 **Data Scientist** with a strong background in **AI/ML** and hands-on **PyTorch**<br>
+⚙️ **.NET Backend Developer** passionate about building scalable systems<br>
+🤖 Integrating **Generative AI** into real-world applications<br>
 🚀 Currently improving my **ASP.NET Core** skills
