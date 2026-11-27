@@ -4,3 +4,13 @@
 <div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Poppins&size=32&pause=1500&color=D90429&center=true&vCenter=true&width=700&height=70&lines=Data+Scientist;.NET+Backend+Developer" />
 </div>
+
+---
+
+## 💫 About Me
+
+🌸 Fourth-year **Computer Science** Student at Cairo University
+📊 **Data Scientist** with a strong background in **AI/ML** and hands-on **PyTorch**
+💻 **.NET Backend Developer** passionate about building scalable systems
+🤖 Integrating **Generative AI** into real-world applications
+🚀 Currently improving my **ASP.NET Core** skills
